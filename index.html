@@ -79,6 +79,12 @@
     p{ margin:.6rem 0 1rem; }
 
     .gallery{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+    .isispace-gallery{ grid-template-columns: minmax(0, 1fr) minmax(0, 2.25fr) minmax(0, 1fr); align-items: start; }
+    .isispace-gallery img{ height: auto; aspect-ratio: auto; }
+    @media (max-width: 640px){
+      .isispace-gallery{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .isispace-gallery .gala-wide{ grid-column: 1 / -1; grid-row: 1; }
+    }
     figure{ margin: 0; border-radius: 16px; overflow: hidden; background:#fff; box-shadow: 0 10px 28px rgba(0,0,0,.12); outline: none; border:1px solid #eaeaea; }
     figure:focus{ box-shadow: 0 0 0 3px rgba(17,17,17,.9); }
     figure img{ width:100%; height: 100%; display:block; border:0; aspect-ratio: 4/3; object-fit: cover; transition: transform .35s var(--lb-ease); cursor: zoom-in; border-radius: 12px; }
@@ -175,6 +181,7 @@
 <a href="#embassy">Embassy</a>
 <a href="#hilton-rotterdam">Hilton Rotterdam</a>
 <a href="#lucanet">Lucanet</a>
+<a href="#isispace">ISISPACE</a>
 <a href="#events">Events</a>
 <a href="#architecture">Architecture</a>
 <a href="#videography">Videography</a>
@@ -245,6 +252,21 @@
 <figure tabindex="0">
 <img alt="Attendees talking at Lucanet World In Focus in The Hague" loading="lazy" src="media/lucanet/lucanet-world-in-focus-networking-the-hague.jpg"/>
 <figcaption>A candid conversation between attendees during the conference.</figcaption>
+</figure>
+</div>
+</section>
+<section class="reveal" id="isispace">
+<h2>ISISPACE Corporate Gala</h2>
+<p>Photography for ISISPACE’s 20th anniversary gala at the Kurhaus in Scheveningen, capturing candid guest moments and live music.</p>
+<div class="gallery isispace-gallery">
+<figure tabindex="0">
+<img alt="A smiling guest holding a champagne glass at the ISISPACE gala" loading="lazy" src="media/isispace/DSCF2825.webp" width="1365" height="2048"/>
+</figure>
+<figure class="gala-wide" tabindex="0">
+<img alt="Guests watching the live performance at the ISISPACE 20th anniversary gala" loading="lazy" src="media/isispace/DSCF3323.webp" width="2048" height="1365"/>
+</figure>
+<figure tabindex="0">
+<img alt="Musicians performing live at the ISISPACE gala" loading="lazy" src="media/isispace/DSCF3177.webp" width="1365" height="2048"/>
 </figure>
 </div>
 </section>
